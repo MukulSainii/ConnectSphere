@@ -1,5 +1,5 @@
 # web-based-project
-This Smart Contact Manager application is a web-based platform designed to manage personal or professional contacts efficiently.
+This ConnectSphere application is a web-based platform designed to manage personal or professional contacts efficiently.
 Utilizing Spring Boot as its foundation, it typically includes features such as:
     Spring Security: For robust authentication and authorization, ensuring that only authorized users can access or modify contact information.
     CRUD Operations: Allowing users to create, read, update, and delete (CRUD) contact details seamlessly.
